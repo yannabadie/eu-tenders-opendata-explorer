@@ -14,5 +14,3 @@
 
 - [EU TED Public Tenders Procurement API (RapidAPI)](https://rapidapi.com/YannAbadie/api/eu-ted-public-tenders-procurement-api): Hosted REST gateway with caching and consistent JSON schema.
 - [EU Public Tenders Actor (Apify Store, Pay-Per-Event)](https://apify.com/yannabadie/eu-public-tenders-ted-boamp?fpr=zuvzfw): Automated EU TED v3 + French BOAMP notice extraction.
-- [Pack Complet Conformité UE & France 2026–2027 (Gumroad, 39 EUR)](https://yannabadi.gumroad.com/l/pack-conformite-ue-france-2026-2027): Factur-X 2026–2027 practical guide + EU AI Act/CRA/EAA compliance guide + Notion Command Center.
-- [FacturKit 2027 (EN Edition)](https://yannabadie.github.io/facturkit-2027/en.html)

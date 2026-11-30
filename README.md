@@ -20,7 +20,7 @@ Generates `index.html`, `sectors/index.html`, `60` `/sectors/<country>-<sector>.
 - **Zyla API Hub (`80 %` Creator Hub)**: Edge-cached Cloudflare Worker Open-Data syndication
 - **Apify Pay-Per-Event Actor (`$3–4 / 1k`, `$5/mo` free credits)**: [EU Public Tenders (TED + BOAMP) Actor](https://apify.com/yannabadie/eu-public-tenders-ted-boamp?fpr=zuvzfw) *(partner link)*
 - **Open-Source MCP Server & n8n Templates (MIT)**: [`eu-us-opendata-mcp`](https://github.com/yannabadie/eu-us-opendata-mcp) · [`official-opendata-mcp-n8n-templates`](https://github.com/yannabadie/official-opendata-mcp-n8n-templates)
-- **EU B2B Compliance Toolkits**: [FacturKit 2027 (Factur-X)](https://yannabadie.github.io/facturkit-2027/) · [CRA-SBOM-Guard (GitHub Marketplace)](https://github.com/marketplace/actions/cra-sbom-guard-eu-cyber-resilience-act-art-14-scanner) · [Factur-X Validator (GitHub Marketplace)](https://github.com/marketplace/actions/factur-x-france-2026-2027-validator-en-16931-pdf-a-3)
+- **EU B2B Compliance Toolkits**: [CRA-SBOM-Guard (GitHub Marketplace)](https://github.com/marketplace/actions/cra-sbom-guard-eu-cyber-resilience-act-art-14-scanner) · [Factur-X Validator (GitHub Marketplace)](https://github.com/marketplace/actions/factur-x-france-2026-2027-validator-en-16931-pdf-a-3)
 
 ## License
 

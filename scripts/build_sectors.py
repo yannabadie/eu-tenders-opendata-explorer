@@ -27,9 +27,6 @@ N8N_REPO = "https://github.com/yannabadie/official-opendata-mcp-n8n-templates"
 MCP_REPO = "https://github.com/yannabadie/eu-us-opendata-mcp"
 GH_ACTION_FACTURX = "https://github.com/marketplace/actions/factur-x-france-2026-2027-validator-en-16931-pdf-a-3"
 GH_ACTION_CRA = "https://github.com/marketplace/actions/cra-sbom-guard-eu-cyber-resilience-act-art-14-scanner"
-FACTURKIT_URL = "https://yannabadie.github.io/facturkit-2027/"
-FACTURKIT_EN = "https://yannabadie.github.io/facturkit-2027/en.html"
-GUMROAD_COCKPIT = "https://yannabadi.gumroad.com/l/hfxuuz"
 GUMROAD_EU_GUIDE = "https://yannabadi.gumroad.com/l/eu-compliance-2026-2027-guide"
 GUMROAD_EU_NOTION = "https://yannabadi.gumroad.com/l/eu-compliance-2026-2027-notion-pack"
 GUMROAD_FREELANCE_NOTION = "https://yannabadi.gumroad.com/l/freelance-ei-france-2026-notion-cockpit"
@@ -69,8 +66,7 @@ def render_footer(prefix: str) -> str:
         <a href="{prefix}sectors/index.html">All 60 Country × Sector Guides</a> ·
         <a href="{prefix}sitemap.xml">Sitemap</a> ·
         <a href="{RAPIDAPI_TED}" target="_blank" rel="noopener">RapidAPI TED API</a> ·
-        <a href="{APIFY_PARTNER}" target="_blank" rel="noopener noreferrer sponsored">Apify ($5/mo Free Credits)</a> ·
-        <a href="{FACTURKIT_EN}" target="_blank" rel="noopener">FacturKit 2027</a>
+        <a href="{APIFY_PARTNER}" target="_blank" rel="noopener noreferrer sponsored">Apify ($5/mo Free Credits)</a>
       </p>
       <p class="disclosure">Independent open-data procurement intelligence portal. All tender metadata originates from the European Union Publications Office (TED v3). Links to Apify include a transparent partner referral (<code>rel="sponsored"</code>) with $5/month free platform credits and zero extra cost.</p>
     </div>
@@ -109,10 +105,10 @@ def render_conversion_rails() -> str:
           <article class="rail-card">
             <div>
               <span class="rail-tag">EU Compliance Toolkits</span>
-              <h3>GitHub Marketplace Actions &amp; FacturKit 2027</h3>
-              <p>Bidding on EU public contracts? Automate CRA Art. 14 SBOM checks (<code>CRA-SBOM-Guard</code>) and French Factur-X EN 16931 compliance (<code>FacturKit 2027</code> / <a href="{GUMROAD_COCKPIT}" target="_blank" rel="noopener noreferrer">Gumroad 79 €</a>).</p>
+              <h3>CRA-SBOM-Guard on GitHub Marketplace</h3>
+              <p>Bidding on EU public contracts? Automate CRA Art. 14 SBOM checks (<code>CRA-SBOM-Guard</code>).</p>
             </div>
-            <a class="btn-rail" href="{GH_ACTION_CRA}" target="_blank" rel="noopener">CRA &amp; Factur-X Actions →</a>
+            <a class="btn-rail" href="{GH_ACTION_CRA}" target="_blank" rel="noopener">Get CRA-SBOM-Guard →</a>
           </article>
         </div>
 
@@ -566,7 +562,7 @@ def build_home_page(data: dict) -> str:
             "name": "What EU B2B compliance rules affect suppliers bidding on public contracts in 2026–2027?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Software and digital suppliers face EU Cyber Resilience Act Art. 14 reporting (in force since September 11, 2026 — automated via our CRA-SBOM-Guard GitHub Action) and French B2B Factur-X EN 16931 e-invoicing (reception active since September 1, 2026 — supported via FacturKit 2027 and our Factur-X GitHub Action).",
+                "text": "Software and digital suppliers face EU Cyber Resilience Act Art. 14 reporting (in force since September 11, 2026 — automated via our CRA-SBOM-Guard GitHub Action) and French B2B Factur-X EN 16931 e-invoicing (reception active since September 1, 2026 — supported via our Factur-X GitHub Action).",
             },
         },
     ]
